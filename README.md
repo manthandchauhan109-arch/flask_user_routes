@@ -68,11 +68,10 @@ flask_user_routes/
    Expected response:
    ```json
    [
-     { "id": 1, "name": "Alice", "role": "Admin" },
-     { "id": 2, "name": "Bob", "role": "User" }
+     { "id": 1, "name": "ada" }
    ]
    ```
 
 ## Notes
 
-- Added placeholder `user_model.py` and `app.py` so `user_routes.py` can be imported and run directly. Replace `get_users()` with your own database query when needed.
+- Includes `app.py` so `user_routes.py` and `user_model.py` can be run directly. Replace `get_users()` with your own database query when needed.
